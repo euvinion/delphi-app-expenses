@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/01/14 06:42:02.000.080,=C:\Users\vinid\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/05 20:38:05.000.455,=C:\Users\vinid\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/22 19:08:18.000.712,=C:\Users\vinid\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/22 20:25:27.000.604,C:\Users\vinid\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\vinid\OneDrive\Desktop\[ SISTEMA DESPESAS ]\src\view\sistema\FrmDespesas.dfm</Transaction>
+    <Transaction>2026/02/22 20:25:27.000.604,C:\Users\vinid\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\vinid\OneDrive\Desktop\[ SISTEMA DESPESAS ]\src\view\sistema\FrmDespesas.pas</Transaction>
+    <Transaction>2026/02/22 20:25:32.000.290,C:\Users\vinid\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\vinid\OneDrive\Desktop\[ SISTEMA DESPESAS ]\src\Project1.dproj</Transaction>
+    <Transaction>2026/02/22 20:49:51.000.700,=C:\Users\vinid\OneDrive\Desktop\[ SISTEMA DESPESAS ]\src\Unit1.pas</Transaction>
+    <Transaction>2026/02/22 20:50:45.000.899,C:\Users\vinid\OneDrive\Desktop\[ SISTEMA DESPESAS ]\src\Unit1.dfm=C:\Users\vinid\OneDrive\Desktop\[ SISTEMA DESPESAS ]\src\database\Database.dfm</Transaction>
+    <Transaction>2026/02/22 20:50:45.000.899,C:\Users\vinid\OneDrive\Desktop\[ SISTEMA DESPESAS ]\src\Unit1.pas=C:\Users\vinid\OneDrive\Desktop\[ SISTEMA DESPESAS ]\src\database\Database.pas</Transaction>
+    <Transaction>2026/02/23 07:33:03.000.375,=C:\Users\vinid\OneDrive\Desktop\[ SISTEMA DESPESAS ]\src\Unit1.pas</Transaction>
+    <Transaction>2026/02/23 09:49:50.000.042,=C:\Users\vinid\OneDrive\Desktop\[ SISTEMA DESPESAS ]\src\Unit1.pas</Transaction>
+    <Transaction>2026/02/23 09:50:06.000.707,C:\Users\vinid\OneDrive\Desktop\[ SISTEMA DESPESAS ]\src\model\uUtils.pas=C:\Users\vinid\OneDrive\Desktop\[ SISTEMA DESPESAS ]\src\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>
